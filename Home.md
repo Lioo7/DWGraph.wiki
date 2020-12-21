@@ -8,6 +8,7 @@ Welcome to the Pokémon game!
 * The game contains 24 levels from 0 to 23.
 * The time of each level is between 30-60 seconds.
 
+
 ## Characters
 * Ash Ketchum - A Pokémon Trainer from Pallet Town whose goal is to become a Pokémon Master.
   He corresponds to the agent in the game.
@@ -24,6 +25,7 @@ Welcome to the Pokémon game!
   He corresponds to the Pokémon which is located on the edges whose source node are lesser than the destination node.
 
 ![alt text](https://cdn.bulbagarden.net/upload/thumb/b/bb/135Jolteon.png/375px-135Jolteon.png)
+
 
 
 ## Scenarios 
@@ -45,6 +47,7 @@ There are six different scenarios in the game:
 
 6. Levels: 17-23
 ![alt text](https://i.ibb.co/K9yBTqg/6-23.png)
+
 
 
 ## How to run and play
