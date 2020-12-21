@@ -1,4 +1,4 @@
-Welcome to the Pokémon game!
+WELCOME TO THE POKÉMON GAME!
 =============================
 ![alt text](https://i.ibb.co/FH9g10W/COVER.jpg)
   
