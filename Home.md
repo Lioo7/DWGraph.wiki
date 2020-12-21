@@ -16,13 +16,13 @@ Welcome to the Pokémon game!
 ![alt text](https://i.ibb.co/8bNj5rr/ash.png)
 
 * Pikachu - An electric type species of Pokémon.
-  He corresponds to the Pokémon which is located on the edges whose source node are greater than the destination node.
+  He corresponds to the Pokémon which is located on the edges whose source nodes are greater than the destination node.
 
 ![alt text](https://upload.wikimedia.org/wikipedia/en/a/a6/Pok%C3%A9mon_Pikachu_art.png)
 
 
 * Jolteon - An Electric type species of Pokémon.
-  He corresponds to the Pokémon which is located on the edges whose source node are lesser than the destination node.
+  He corresponds to the Pokémon which is located on the edges whose source nodes are lesser than the destination node.
 
 ![alt text](https://cdn.bulbagarden.net/upload/thumb/b/bb/135Jolteon.png/375px-135Jolteon.png)
 
