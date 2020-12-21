@@ -3,8 +3,8 @@
 ![alt text](https://i.ibb.co/FH9g10W/COVER.jpg)
   
 ## About the Game  
-* The purpose of the game is to get the highest score possible.
-* You collect points by collect Pokémon, each Pokémon has a value that increases the total score.
+* The goal of the game is to catch as many Pokémon as possible in order to get the highest score.
+* You collect points by catching Pokémon, each Pokémon has a value that increases your total score.
 * The game contains 24 levels from 0 to 23.
 * The time of each level is between 30-60 seconds.
 
