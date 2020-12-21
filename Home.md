@@ -28,8 +28,8 @@ Welcome to the Pokémon game!
 
 
 
-## Scenarios 
-There are six different scenarios in the game:
+## Arenas 
+There are six different arenas in the game:
 1. Levels: 0-3
 ![alt text](https://i.ibb.co/GM5F44Z/1-1.png)
 
