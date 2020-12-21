@@ -62,6 +62,6 @@ There are six different arenas in the game:
 6. Enter your ID
    (Note: The program doesn't accept fake IDs).
 
-![alt text](https://i.ibb.co/0VcnBHL/input.png)
+![alt text](https://i.ibb.co/LrMywK7/input.png)
 
 7. Have fun! :)
