@@ -1,5 +1,5 @@
-#Welcome to thePokémon game!
-============================
+#Welcome to the Pokémon game!
+=============================
 ![alt text](https://i.ibb.co/FH9g10W/COVER.jpg)
   
 ## About the Game  
