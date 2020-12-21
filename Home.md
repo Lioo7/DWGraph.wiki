@@ -11,17 +11,16 @@
 ## Characters
 * Ash Ketchum - A Pokémon Trainer from Pallet Town whose goal is to become a Pokémon Master.
   He plays the agent in the game.
-  ![alt text](https://i.ibb.co/8bNj5rr/ash.png)
-
+![alt text](https://i.ibb.co/8bNj5rr/ash.png)
 
 * Pikachu - An electric-type species of Pokémon.
   He plays the Pokémon who locates on the edges that the source node is greater than the destination node.
-  ![alt text](https://upload.wikimedia.org/wikipedia/en/a/a6/Pok%C3%A9mon_Pikachu_art.png)
+![alt text](https://upload.wikimedia.org/wikipedia/en/a/a6/Pok%C3%A9mon_Pikachu_art.png)
 
 
 * Jolteon - An Electric-type species of Pokémon.
   He plays the Pokémon who locates on the edges that the source node is lesser than the destination node.
-  ![alt text](https://cdn.bulbagarden.net/upload/thumb/b/bb/135Jolteon.png/375px-135Jolteon.png)
+![alt text](https://cdn.bulbagarden.net/upload/thumb/b/bb/135Jolteon.png/375px-135Jolteon.png)
 
 
 ## Scenarios 
@@ -50,6 +49,7 @@ There are six different scenarios in the game:
 2. Click on the Download ZIP button.
 3. Open the project on your computer.
 4. Run Ex2.
+
 5. Enter your ID.
 ![alt text](https://i.ibb.co/0VcnBHL/input.png)
 
