@@ -1,6 +1,3 @@
-CL_Pokemon
-==========
-
 Field Details
 =============
 
