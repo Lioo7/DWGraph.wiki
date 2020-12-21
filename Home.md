@@ -64,4 +64,5 @@ There are six different arenas in the game:
 
 ![alt text](https://i.ibb.co/LrMywK7/input.png)
 
-7. ![alt text](https://i.ibb.co/CpjBLry/HAVE-FUN.png)
+7. 
+![alt text](https://i.ibb.co/CpjBLry/HAVE-FUN.png)
