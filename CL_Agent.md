@@ -1,12 +1,12 @@
-CL_Agent
-========
-
 Field Details
 =============
-## EPS
-public static final double EPS
-See Also:
-Constant Field Values
+ * speed - which represents the speed of the agent.
+ * The speed is changed according to the number of pokemon who eats, the greater the value, the greater the speed.
+ * pos - which represents the position of the agent in the graph.
+ * currEdge - which represents the current agent's edge.
+ * currNode - which represents the current agent's node.
+ * value - which represents the agent's value, which sums the value of tall the Pokémon that the agent ate.
+ * targetPokemonsList - which contains the ID of all the Pokémon that the agent is chasing.
 
 Constructor Details
 ===================
