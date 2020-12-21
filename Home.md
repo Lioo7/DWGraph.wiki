@@ -9,6 +9,8 @@ WELCOME TO THE POKÉMON GAME!
 * The time of each level is between 30-60 seconds.
 
 
+
+
 ## Characters
 * Ash Ketchum - A Pokémon Trainer from Pallet Town whose goal is to become a Pokémon Master.
   He corresponds to the agent in the game.
@@ -25,6 +27,7 @@ WELCOME TO THE POKÉMON GAME!
   He corresponds to the Pokémon which is located on the edges whose source nodes are lesser than the destination node.
 
 ![alt text](https://cdn.bulbagarden.net/upload/thumb/b/bb/135Jolteon.png/375px-135Jolteon.png)
+
 
 
 
@@ -50,6 +53,7 @@ There are six different arenas in the game:
 
 
 
+
 ## How to run the game
 1. Click on the green Clone or the Download button on the right.
 2. Click on the Download ZIP button.
@@ -66,6 +70,9 @@ There are six different arenas in the game:
 
 7. 
 ![alt text](https://i.ibb.co/CpjBLry/HAVE-FUN.png)
+
+
+
 
 ## Results table
 
