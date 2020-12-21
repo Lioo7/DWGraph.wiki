@@ -55,7 +55,9 @@ There are six different scenarios in the game:
 5. Choose a level between 0-23.
 
 ![alt text](https://i.ibb.co/XDRHZGK/messege.png)
+
 6. Enter your ID.
 
 ![alt text](https://i.ibb.co/0VcnBHL/input.png)
+
 7. Have fun! :)
