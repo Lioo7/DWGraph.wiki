@@ -50,7 +50,7 @@ There are six different arenas in the game:
 
 
 
-## How to run and play
+## How to run the game
 1. Click on the green Clone or the Download button on the right.
 2. Click on the Download ZIP button.
 3. Open the project on your computer.
